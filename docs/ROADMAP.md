@@ -1,6 +1,9 @@
 # Product roadmap and delivery playbook
 
-Status: proposed direction; no application features are implemented yet.
+Status: proposed long-term direction. A dependency-free web starter now provides
+adult maintenance-energy estimates, general macro reference ranges, and labeled
+future-feature placeholders. Goals, tracking, recipes, accounts, micronutrient
+analysis, and iOS remain unimplemented.
 
 ## 1. Product vision and scope
 
@@ -75,6 +78,12 @@ intake.
 
 These are proposed choices. Resolve versions and compatibility when scaffolding,
 and document material changes to the direction here.
+
+The first iteration intentionally uses plain HTML, CSS, browser JavaScript, and
+a Node.js development server with no third-party dependencies. It requires no
+paid services or external integrations. Calculations are separated from the UI
+for a later migration to the proposed stack. Macro output is explicitly limited
+to general adult reference ranges, not the personalized plans described below.
 
 | Layer | Recommendation | Rationale |
 | --- | --- | --- |
